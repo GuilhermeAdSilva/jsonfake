@@ -1,0 +1,25 @@
+{
+  "jogadores": [
+    { "id": 1, "nome": "jogador01", "email": "jogador01@email", "senha": "1", "confirmacaoSenha": "1", "sexo": "M", "telefone": "00000000000" },
+    { "id": 2, "nome": "jogador02", "email": "jogador02@email", "senha": "2", "confirmacaoSenha": "2", "sexo": "F", "telefone": "11111111111" },
+    { "id": 3, "nome": "jogador03", "email": "jogador03@email", "senha": "3", "confirmacaoSenha": "3", "sexo": "M", "telefone": "22222222222" }
+  ],
+
+  "presidentes": [
+    { "id": 1, "nome": "presidente01", "email": "presidente01@email", "senha": "1", "confirmacaoSenha": "1", "sexo": "M", "telefone": "00000000000" },
+    { "id": 2, "nome": "presidente02", "email": "presidente02@email", "senha": "2", "confirmacaoSenha": "2", "sexo": "F", "telefone": "11111111111" },
+    { "id": 3, "nome": "presidente03", "email": "presidente03@email", "senha": "3", "confirmacaoSenha": "3", "sexo": "M", "telefone": "22222222222" }
+  ],
+
+  "tecnicos": [
+    { "id": 1, "nome": "tecnico01", "email": "tecnico01@email", "senha": "1", "confirmacaoSenha": "1", "sexo": "M", "telefone": "00000000000" },
+    { "id": 2, "nome": "tecnico02", "email": "tecnico02@email", "senha": "2", "confirmacaoSenha": "2", "sexo": "F", "telefone": "11111111111" },
+    { "id": 3, "nome": "tecnico03", "email": "tecnico03@email", "senha": "3", "confirmacaoSenha": "3", "sexo": "M", "telefone": "22222222222" }
+  ],
+
+  "arbitros": [
+    { "id": 1, "nome": "arbitro01", "email": "arbitro01@email", "senha": "1", "confirmacaoSenha": "1", "sexo": "M", "telefone": "00000000000" },
+    { "id": 2, "nome": "arbitro02", "email": "arbitro02@email", "senha": "2", "confirmacaoSenha": "2", "sexo": "F", "telefone": "11111111111" },
+    { "id": 3, "nome": "arbitro03", "email": "arbitro03@email", "senha": "3", "confirmacaoSenha": "3", "sexo": "M", "telefone": "22222222222" }
+  ]
+}
