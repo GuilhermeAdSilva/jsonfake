@@ -1,8 +1,8 @@
 {
   "jogadores": [
-    { "id": 1, "nome": "jogador01", "email": "jogador01@email", "senha": "1", "confirmacaoSenha": "1", "sexo": "M", "telefone": "00000000000" },
-    { "id": 2, "nome": "jogador02", "email": "jogador02@email", "senha": "2", "confirmacaoSenha": "2", "sexo": "F", "telefone": "11111111111" },
-    { "id": 3, "nome": "jogador03", "email": "jogador03@email", "senha": "3", "confirmacaoSenha": "3", "sexo": "M", "telefone": "22222222222" }
+    { "id": 1, "nome": "jogador01", "email": "jogador01@email", "senha": "1", "confirmacaoSenha": "1", "sexo": "M", "telefone": "00000000000", "idTime": 1 },
+    { "id": 2, "nome": "jogador02", "email": "jogador02@email", "senha": "2", "confirmacaoSenha": "2", "sexo": "F", "telefone": "11111111111", "idTime": 2 },
+    { "id": 3, "nome": "jogador03", "email": "jogador03@email", "senha": "3", "confirmacaoSenha": "3", "sexo": "M", "telefone": "22222222222", "idTime": 1 }
   ],
 
   "presidentes": [
